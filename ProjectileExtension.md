@@ -5,7 +5,7 @@ Allows for ranged weapons to be able to ignore walls or roofs when firing projec
 ![](https://cdn.discordapp.com/attachments/422799545290981386/500314795686232075/Demo-ProjectileExtension.gif)
 > Modified gun on the left can shoot through walls.
 
-## Example Component (Use this!)
+## Example Extension (Use this!)
 Here is an XML example (parts have been removed with <...>s) of the Bats I use in the Rim of Madness - Vampire mod.
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
