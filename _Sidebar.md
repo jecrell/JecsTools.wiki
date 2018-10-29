@@ -13,6 +13,7 @@ Add Abilities to Equipment
 
 Add Animations and Sounds
 1. [[CompAnimated| CompAnimated]]
+2. [[CompAnimatedOver| CompAnimatedOver]]
 2. [[CompOverlays| CompOverlays]]
 3. [[CompExtraSounds| CompExtraSounds]]
 4. [[CompOversizedWeapon| CompOversizedWeapon]]
