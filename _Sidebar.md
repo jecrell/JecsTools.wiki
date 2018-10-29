@@ -14,13 +14,13 @@ Add Abilities to Equipment
 Add Animations and Sounds
 1. [[CompAnimated| CompAnimated]]
 2. [[CompAnimatedOver| CompAnimatedOver]]
-2. [[CompOverlays| CompOverlays]]
-3. [[CompExtraSounds| CompExtraSounds]]
-4. [[CompOversizedWeapon| CompOversizedWeapon]]
-5. [[CompActivatableEffect| CompActivatableEffect]]
-6. [[CompLumbering| CompLumbering]]
-7. [[CompDelayedSpawer| CompDelayedSpawner]]
-8. [[CompToggleDef| CompToggleDef]]
+3. [[CompOverlays| CompOverlays]]
+4. [[CompExtraSounds| CompExtraSounds]]
+5. [[CompOversizedWeapon| CompOversizedWeapon]]
+6. [[CompActivatableEffect| CompActivatableEffect]]
+7. [[CompLumbering| CompLumbering]]
+8. [[CompDelayedSpawer| CompDelayedSpawner]]
+9. [[CompToggleDef| CompToggleDef]]
 
 Add Vehicles
 1. [[CompVehicle| CompVehicle]]
