@@ -4,15 +4,14 @@ Do subnodes if assigned to one of these work types
 
 Example
 ```
+<li Class="ThinkNode.ThinkNode_ConditionalWorkTypeDefs">
+  <workTypeDefs>
+    <li>Warden</li>
+  </workTypeDefs>
+  <subNodes>
+    <li Class="JobGiver_WanderOwnRoom"/>
+  </subNodes>
 </li>
-                                    <li Class="ThinkNode.ThinkNode_ConditionalWorkTypeDefs">
-                                        <workTypeDefs>
-                                            <li>Warden</li>
-                                        </workTypeDefs>
-                                        <subNodes>
-                                            <li Class="JobGiver_WanderOwnRoom"/>
-                                        </subNodes>
-                                    </li>
 ```
 
 
