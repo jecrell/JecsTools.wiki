@@ -44,6 +44,50 @@ Looks if the pawn has the given hediff then perform the subnodes.
 </li>
 ```
 
+### ThinkNodes.ThinkNode_ConditionalHunter
+- allowBrawlers - true,false
+
+### ThinkNode_ConditionalDelay
+- min, max - Whole Numbers
+
+### ThinkNode_ConditionalMissingHuntingWeapon
+- No properties
+
+### Example Patch:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+    <Operation Class="PatchOperationInsert">
+        <xpath>/Defs/ThinkTreeDef[defName = "Humanlike"]/thinkRoot/subNodes/li[@Class="ThinkNode_SubtreesByTag"]</xpath>
+        <value>
+            <li Class="ThinkNode_ConditionalDrafted">
+                <invert>true</invert>
+                <subNodes>
+                    <li Class="ThinkNodes.ThinkNode_ConditionalDelay">
+                        <min>1000</min>
+                        <max>5000</max>
+                        <subNodes>
+                          ...
+                        </subNodes>
+                    </li>
+                    <li Class="ThinkNodes.ThinkNode_ConditionalHunter">
+                        <allowBrawlers>false</allowBrawlers>
+                        <subNodes>
+                            <li Class="ThinkNodes.ThinkNode_ConditionalMissingHuntingWeapon">
+                                <subNodes>
+                                   ...
+                                </subNodes>
+                            </li>
+                        </subNodes>
+                    </li>
+                </subNodes>
+            </li>
+        </value>
+    </Operation>
+</Patch>
+```
+
 
 
 Remember all conditionals can have <inverse> flag. 
