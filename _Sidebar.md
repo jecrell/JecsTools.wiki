@@ -34,8 +34,9 @@ Add World Jobs
 1. [[Home (Caravan Jobs)| Home (Caravan Jobs)]]
 
 Misc
-1. [[PlaceWorker_OnTopOfWalls]]
-2. [[PlaceWorker_Outline| PlaceWorker_Outline]]
-3. [[TransformedPart| TransformedPart]]
-4. [[ApparelExtension | ApparelExtension]]
-5. [[ProjectileExtension | ProjectileExtension]]
+1. [[ThinkNodes| ThinkNodes]]
+2. [[PlaceWorker_OnTopOfWalls]]
+3. [[PlaceWorker_Outline| PlaceWorker_Outline]]
+4. [[TransformedPart| TransformedPart]]
+5. [[ApparelExtension | ApparelExtension]]
+6. [[ProjectileExtension | ProjectileExtension]]
