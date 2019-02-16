@@ -1,6 +1,7 @@
 ## Gist
 Make your weapons look bigger when equipped!
-When your weapon's `ThingDef` has `CompOversizedWeapon` inside its list of `<comps>`, the weapon will be able to be *over*sized or bigger than the standard limits of RimWorld. In default RimWorld settings, there is only a maximum of around `64x64 pixels`, which is often far too small for heavy-duty weapons like rocket launchers.
+
+In unmodded RimWorld the `drawSize` value in `graphicData` in `ThingDef` does not apply to equipped weapons. This component forces RimWorld to use the `drawSize` you select for your weapon. 
 
 ## Example Component (Use this!)
 Here is an XML example (parts have been removed with <...>s) of the Bats I use in the Rim of Madness - Vampire mod.
@@ -11,7 +12,10 @@ Here is an XML example (parts have been removed with <...>s) of the Bats I use i
   <ThingDef ParentName="BaseWeaponNeolithic">
     <defName>LotRE_Bow_Galadhrim</defName>
     <label>galadhrim-elf bow</label>
-    <description>The longbow preferred by the Galadhrim. A powerful long range weapon.</description>
+    <graphicData>
+      ...
+      <drawSize>1.5</drawSize>
+    </graphicData>
     ...
     <comps>
       <li Class="CompOversizedWeapon.CompProperties_OversizedWeapon">
