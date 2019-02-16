@@ -4,7 +4,7 @@ Make your weapons look bigger when equipped!
 In unmodded RimWorld the `drawSize` value in `graphicData` in `ThingDef` does not apply to equipped weapons. This component forces RimWorld to use the `drawSize` you select for your weapon. 
 
 ## Example Component (Use this!)
-Here is an XML example (parts have been removed with <...>s) of the Bats I use in the Rim of Madness - Vampire mod.
+Here is an XML example (parts have been removed with <...>s) of a simple weapon with a working `drawSize` due to adding CompOversizedWeapon to its list of `<comps>`.
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
