@@ -1,6 +1,6 @@
 As of JecsTools 1.4.1.0 (10/27/22), modders can now give PawnKindDefs random chances for genetics using JecsTools.PawnKindGeneExtension on PawnKindDefs under modExtensions
 
-This extension is a list of gene chances with three variables:
+This extension is a list of `genes` with three variables:
 * `defName` the name of the GeneDef
 * `chance` a number between 1 and 100 representing the % chance of a gene being given. If not used but a def is given, the chance defaults to 100%.
 * `xenogene` a true/false that determines if a gene is a xenogene (true) or endogene (false, default). Endogenes can be inherited by pawns from their parents and given to their offspring while xenogenes cannot and must be implanted on other pawns during gameplay if desired.
