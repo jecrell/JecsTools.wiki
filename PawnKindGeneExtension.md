@@ -1,6 +1,6 @@
 Modders can now give PawnKindDefs random chances for genetics using JecsTools.PawnKindGeneExtension on PawnKindDefs under modExtensions
 
-In the XML snippet below, TownsFolk are given a 15% chance to have a custom GeneDef (Innsmouth Look Jaws):
+In the XML snippet below, all PawnKindDefs that share the TownsFolkBase name tag are given a 15% chance to have a custom GeneDef ROM_InnsmouthLook_Jaw (Innsmouth Look Jaws):
 
 ```xml<?xml version="1.0" encoding="utf-8"?>
 <Defs>
