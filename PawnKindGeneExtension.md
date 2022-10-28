@@ -13,7 +13,7 @@ In the XML snippet below, all PawnKindDefs that share the TownsFolkBase name tag
           <li>
             <defName>ROM_InnsmouthLook_Jaw</defName>
             <chance>15</chance>
-            <xenogene>false</xenogene> <!-- This will use an endogene instead of xenogene. Endogenes can be inherited from parents while xenogenes cannot -->
+            <xenogene>false</xenogene>
           </li>
     ...
 ```
