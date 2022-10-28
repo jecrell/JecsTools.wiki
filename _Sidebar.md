@@ -11,6 +11,9 @@ Add Abilities to Equipment
 2. [[CompDeflector| CompDeflector]]
 3. [[CompInstalledPart| CompInstalledPart]]
 
+Add Genes to PawnKindDefs
+1. [[PawnKindGeneExtension]]
+
 Add Animations and Sounds
 1. [[CompAnimated| CompAnimated]]
 2. [[CompAnimatedOver| CompAnimatedOver]]
