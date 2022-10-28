@@ -20,6 +20,9 @@ In the XML snippet below, all PawnKindDefs that share the TownsFolkBase name tag
             <chance>15</chance>
             <xenogene>false</xenogene>
           </li>
+        </genes>
+      </li>
+    </modExtensions>
     ...
 ```
 
