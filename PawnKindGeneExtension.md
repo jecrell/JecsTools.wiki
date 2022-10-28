@@ -2,7 +2,8 @@ As of JecsTools 1.4.1.0 (10/27/22), modders can now give PawnKindDefs random cha
 
 In the XML snippet below, all PawnKindDefs that share the TownsFolkBase name tag are given a 15% chance to have a custom GeneDef ROM_InnsmouthLook_Jaw (Innsmouth Look Jaws):
 
-```xml<?xml version="1.0" encoding="utf-8"?>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <PawnKindDef Name="TownsfolkBase" Abstract="True">
     ...
