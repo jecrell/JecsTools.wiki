@@ -17,3 +17,5 @@ In the XML snippet below, all PawnKindDefs that share the TownsFolkBase name tag
           </li>
     ...
 ```
+
+Note that xenogene is flagged as false, which will make the gene given as an endogene. Endogenes can be inherited by pawns from their parents and given to their offspring while xenogenes cannot and must be implanted on other pawns during gameplay if desired.
